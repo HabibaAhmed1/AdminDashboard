@@ -2,7 +2,7 @@
 import { useState, useEffect } from "react";
 import { Outlet, useNavigate } from "react-router-dom";
 
-import SideBar from "./SideBar";
+import SideBar from "./Sidebar";
 import Navbar from "./Navbar";
 import LogoutModal from "./LogoutModal";
 

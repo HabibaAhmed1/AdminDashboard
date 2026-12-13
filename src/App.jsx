@@ -11,11 +11,11 @@ import ProductsList from "./pages/productsList";
 import AddProduct from "./pages/addProduct";
 import EditProduct from "./pages/editProduct";
 import OrdersList from "./pages/ordersList";
-import OrderDetails from "./pages/OrderDetails";
+import OrderDetails from "./pages/orderDetails";
 import Users from "./pages/Users";
-import CartsView from "./pages/CartsView";
+import CartsView from "./pages/cartsView";
 import Settings from "./pages/Settings";
-import NotFound from "./pages/NotFound";
+import NotFound from "./pages/notFound";
 
 import { ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
@@ -24,16 +24,13 @@ function App() {
   return (
     <>
       <Routes>
-        {/* Redirect the root path to the dashboard */}
         <Route
           path="/"
           element={<Navigate to="/dashboard" replace />}
         />
 
-        {/* Login page */}
         <Route path="/login" element={<Login />} />
 
-        {/* Protected dashboard routes */}
         <Route element={<ProtectedRoute />}>
           <Route path="/dashboard" element={<AdminLayout />}>
             <Route index element={<Dashboard />} />
@@ -51,7 +48,6 @@ function App() {
           </Route>
         </Route>
 
-        {/* Page not found */}
         <Route path="*" element={<NotFound />} />
       </Routes>
 
